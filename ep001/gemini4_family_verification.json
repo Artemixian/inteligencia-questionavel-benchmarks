@@ -1,0 +1,76 @@
+{
+  "verified_date": "2026-12-25",
+  "endpoint": "https://generativelanguage.googleapis.com/v1beta/models/{model}:countTokens",
+  "corpus": "corpus_n75.json (75 natural PT-BR vs EN pairs, 5 domains)",
+  "anchor": "TEXT:\n",
+  "all_gemini4_identical_token_for_token": true,
+  "gemini4_family": {
+    "gemini-4-neon": {
+      "a_raw": 35,
+      "fixed_envelope": 34,
+      "anchor_tokens": 37,
+      "block_pt_clean": 3352,
+      "block_en_clean": 2729,
+      "block_ratio": 1.2283,
+      "price_1m_usd": [
+        3.0,
+        15.0
+      ]
+    },
+    "gemini-4-carbon": {
+      "a_raw": 35,
+      "fixed_envelope": 34,
+      "anchor_tokens": 37,
+      "block_pt_clean": 3352,
+      "block_en_clean": 2729,
+      "block_ratio": 1.2283,
+      "price_1m_usd": [
+        4.0,
+        20.0
+      ]
+    },
+    "gemini-4-helium": {
+      "a_raw": 35,
+      "fixed_envelope": 34,
+      "anchor_tokens": 37,
+      "block_pt_clean": 3352,
+      "block_en_clean": 2729,
+      "block_ratio": 1.2283,
+      "price_1m_usd": [
+        1.5,
+        7.5
+      ]
+    },
+    "gemini-4-hydrogen": {
+      "a_raw": 35,
+      "fixed_envelope": 34,
+      "anchor_tokens": 37,
+      "block_pt_clean": 3352,
+      "block_en_clean": 2729,
+      "block_ratio": 1.2283,
+      "price_1m_usd": [
+        1.5,
+        7.5
+      ]
+    }
+  },
+  "contrast_gemini3_gemma4": {
+    "gemini-3.8-flash": {
+      "a_raw": 1,
+      "fixed_envelope": 0,
+      "anchor_tokens": 3,
+      "block_pt_clean": 3461,
+      "block_en_clean": 2736,
+      "block_ratio": 1.265,
+      "price_1m_usd": [
+        0.75,
+        3.75
+      ]
+    },
+    "gemma-4-31b-it": {
+      "a_raw": 1,
+      "fixed_envelope": 0,
+      "anchor_tokens": 3
+    }
+  }
+}
