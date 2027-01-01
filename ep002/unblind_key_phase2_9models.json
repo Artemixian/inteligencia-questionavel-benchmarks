@@ -1,0 +1,13 @@
+{
+  "ep002_phase2_9models": {
+    "CANDIDATO_A_7B4921": "gpt-6.2-sol",
+    "CANDIDATO_B_BDA45B": "gemini-helium",
+    "CANDIDATO_C_99A4F9": "claude-haiku-5-5",
+    "CANDIDATO_D_22A88A": "gpt-6-luna",
+    "CANDIDATO_E_6664D3": "gemini-4-neon",
+    "CANDIDATO_F_E505FE": "gpt-6.3-astra",
+    "CANDIDATO_G_7ED8A1": "gemini-4-carbon",
+    "CANDIDATO_H_DCF7F2": "claude-opus-5-6",
+    "CANDIDATO_I_8A4282": "claude-sonnet-5-6"
+  }
+}

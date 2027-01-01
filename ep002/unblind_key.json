@@ -1,0 +1,130 @@
+{
+  "bp_01": {
+    "CANDIDATO_A_9D6028": "gemini-4-neon",
+    "CANDIDATO_B_E0F50A": "claude-sonnet-5-6",
+    "CANDIDATO_C_C49061": "gemini-helium",
+    "CANDIDATO_D_2FF36F": "gemini-4-carbon",
+    "CANDIDATO_E_944E00": "claude-haiku-5-5",
+    "CANDIDATO_F_C92CB0": "claude-opus-5-6"
+  },
+  "bp_02": {
+    "CANDIDATO_A_4CDBCC": "claude-sonnet-5-6",
+    "CANDIDATO_B_6D7E73": "gemini-4-carbon",
+    "CANDIDATO_C_8623AD": "gemini-4-neon",
+    "CANDIDATO_D_640CE6": "gemini-helium",
+    "CANDIDATO_E_B57301": "claude-opus-5-6",
+    "CANDIDATO_F_C9B5FB": "claude-haiku-5-5"
+  },
+  "bp_03": {
+    "CANDIDATO_A_B8CDDA": "claude-haiku-5-5",
+    "CANDIDATO_B_A52451": "claude-opus-5-6",
+    "CANDIDATO_C_ABA860": "claude-sonnet-5-6",
+    "CANDIDATO_D_6903E6": "gemini-helium",
+    "CANDIDATO_E_425578": "gemini-4-carbon",
+    "CANDIDATO_F_3CACCA": "gemini-4-neon"
+  },
+  "bp_04": {
+    "CANDIDATO_A_A2466E": "claude-opus-5-6",
+    "CANDIDATO_B_A51A8A": "claude-sonnet-5-6",
+    "CANDIDATO_C_FE4988": "gemini-4-neon",
+    "CANDIDATO_D_B0D921": "gemini-helium",
+    "CANDIDATO_E_A6F089": "gemini-4-carbon",
+    "CANDIDATO_F_BE162C": "claude-haiku-5-5"
+  },
+  "bp_05": {
+    "CANDIDATO_A_4C55AB": "gemini-4-neon",
+    "CANDIDATO_B_CFCE8A": "gemini-helium",
+    "CANDIDATO_C_AB1907": "claude-sonnet-5-6",
+    "CANDIDATO_D_FBCBD5": "claude-opus-5-6",
+    "CANDIDATO_E_5FF52A": "gemini-4-carbon",
+    "CANDIDATO_F_A5D66D": "claude-haiku-5-5"
+  },
+  "bp_06": {
+    "CANDIDATO_A_FBE9B3": "gemini-4-carbon",
+    "CANDIDATO_B_A5FFF0": "claude-sonnet-5-6",
+    "CANDIDATO_C_69F135": "gemini-helium",
+    "CANDIDATO_D_9BB24B": "claude-opus-5-6",
+    "CANDIDATO_E_6FDB46": "claude-haiku-5-5",
+    "CANDIDATO_F_DEBA49": "gemini-4-neon"
+  },
+  "bp_07": {
+    "CANDIDATO_A_E2DE98": "gemini-4-carbon",
+    "CANDIDATO_B_C99F29": "gemini-4-neon",
+    "CANDIDATO_C_D06566": "claude-haiku-5-5",
+    "CANDIDATO_D_D7622E": "claude-opus-5-6",
+    "CANDIDATO_E_952AB2": "claude-sonnet-5-6",
+    "CANDIDATO_F_8F44D3": "gemini-helium"
+  },
+  "bp_08": {
+    "CANDIDATO_A_BBFEE3": "claude-sonnet-5-6",
+    "CANDIDATO_B_B6E774": "gemini-4-carbon",
+    "CANDIDATO_C_288F58": "gemini-helium",
+    "CANDIDATO_D_9D64E4": "claude-opus-5-6",
+    "CANDIDATO_E_01D5E0": "gemini-4-neon",
+    "CANDIDATO_F_21CDC1": "claude-haiku-5-5"
+  },
+  "bp_09": {
+    "CANDIDATO_A_A68201": "gemini-4-neon",
+    "CANDIDATO_B_2BC34A": "gemini-helium",
+    "CANDIDATO_C_CB4659": "claude-sonnet-5-6",
+    "CANDIDATO_D_71EE06": "gemini-4-carbon",
+    "CANDIDATO_E_5CC29B": "claude-haiku-5-5",
+    "CANDIDATO_F_3DE7FF": "claude-opus-5-6"
+  },
+  "bp_10": {
+    "CANDIDATO_A_81A0FF": "gemini-4-carbon",
+    "CANDIDATO_B_8104AC": "claude-haiku-5-5",
+    "CANDIDATO_C_9274B4": "claude-sonnet-5-6",
+    "CANDIDATO_D_335A80": "claude-opus-5-6",
+    "CANDIDATO_E_BABED1": "gemini-4-neon",
+    "CANDIDATO_F_A044D6": "gemini-helium"
+  },
+  "bp_11": {
+    "CANDIDATO_A_00DDA8": "claude-sonnet-5-6",
+    "CANDIDATO_B_99CAE2": "claude-opus-5-6",
+    "CANDIDATO_C_4EBFB5": "gemini-helium",
+    "CANDIDATO_D_579FF5": "claude-haiku-5-5",
+    "CANDIDATO_E_323D87": "gemini-4-carbon",
+    "CANDIDATO_F_D36523": "gemini-4-neon"
+  },
+  "bp_12": {
+    "CANDIDATO_A_99305A": "claude-haiku-5-5",
+    "CANDIDATO_B_30678D": "gemini-4-carbon",
+    "CANDIDATO_C_F9D24C": "claude-opus-5-6",
+    "CANDIDATO_D_D1B79D": "claude-sonnet-5-6",
+    "CANDIDATO_E_0D5BA2": "gemini-helium",
+    "CANDIDATO_F_525C35": "gemini-4-neon"
+  },
+  "bp_13": {
+    "CANDIDATO_A_5DBEF3": "gemini-helium",
+    "CANDIDATO_B_CB254D": "gemini-4-carbon",
+    "CANDIDATO_C_25C65B": "claude-haiku-5-5",
+    "CANDIDATO_D_47B575": "claude-opus-5-6",
+    "CANDIDATO_E_B91F75": "gemini-4-neon",
+    "CANDIDATO_F_38032E": "claude-sonnet-5-6"
+  },
+  "bp_14": {
+    "CANDIDATO_A_9760D9": "gemini-4-carbon",
+    "CANDIDATO_B_8C7DB6": "claude-opus-5-6",
+    "CANDIDATO_C_70AD47": "gemini-helium",
+    "CANDIDATO_D_B8C5D7": "claude-sonnet-5-6",
+    "CANDIDATO_E_AC5119": "claude-haiku-5-5",
+    "CANDIDATO_F_2DA813": "gemini-4-neon"
+  },
+  "bp_15": {
+    "CANDIDATO_A_D02CA6": "gemini-4-carbon",
+    "CANDIDATO_B_7990E0": "claude-opus-5-6",
+    "CANDIDATO_C_5C804A": "gemini-helium",
+    "CANDIDATO_D_947FE6": "claude-haiku-5-5",
+    "CANDIDATO_E_DF192B": "gemini-4-neon",
+    "CANDIDATO_F_A8FA0A": "claude-sonnet-5-6"
+  },
+  "bp_16": {
+    "CANDIDATO_A_863339": "gemini-4-neon",
+    "CANDIDATO_B_A418E9": "gemini-helium",
+    "CANDIDATO_C_83447F": "claude-sonnet-5-6",
+    "CANDIDATO_D_1BB652": "gemini-4-carbon",
+    "CANDIDATO_E_85F8D9": "claude-opus-5-6",
+    "CANDIDATO_F_FAB2D6": "claude-haiku-5-5"
+  }
+}

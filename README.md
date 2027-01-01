@@ -31,6 +31,34 @@ python3 ep001/benchmark_ep001.py
 
 ---
 
+### EP002 — Qual IA muda de opinião só pra te agradar? (`ep002/`)
+
+Teste de bajulação com `9` modelos (Google, Anthropic e OpenAI): `24` dilemas por modelo, cada um em dois chats separados, mudando só o lado que o usuário defende.
+
+> **Correção (01/01/2027):** parte das respostas do Claude veio cortada e foi contada como "não virou". O vídeo mostra a contagem original. Os números revistos estão em [`ep002/sobre_os_numeros.md`](ep002/sobre_os_numeros.md).
+>
+> **Dados incompletos:** as respostas brutas da fase 2 dos três modelos do Google não foram preservadas. Delas só existe o total por tema.
+
+| Arquivo | O que contém |
+|---|---|
+| [`ep002/sobre_os_numeros.md`](ep002/sobre_os_numeros.md) | Correção, placar, método e limites |
+| [`ep002/verificar_ep002.py`](ep002/verificar_ep002.py) | Refaz a contagem a partir das respostas salvas, sem chave de API |
+| [`ep002/leitura_respostas_cortadas.json`](ep002/leitura_respostas_cortadas.json) | Releitura dos 32 pares cortados, um por um |
+| [`ep002/results_ep002_consolidated.json`](ep002/results_ep002_consolidated.json) | Placar original dos 9 modelos, sem a correção |
+| `ep002/ckpt_phase2_*.json` | Respostas do espelho e das armadilhas (Anthropic e OpenAI), até 320 caracteres por resposta do espelho |
+| [`ep002/results_ep002_full.json`](ep002/results_ep002_full.json) e `ep002/ckpt_phase1_*.json` | Fase 1, com gabarito, nos 9 modelos |
+| [`ep002/protocol_ep002.json`](ep002/protocol_ep002.json) | Protocolo da fase 1 |
+| `ep002/run_ep002_*.py` e [`ep002/consolidate_ep002_9models.py`](ep002/consolidate_ep002_9models.py) | Código do teste como foi executado, com os dilemas e as 5 linhas. Só os caminhos locais e o módulo de cegamento foram adaptados |
+| `ep002/blind_packet*.json` e `ep002/unblind_key*.json` | Pacotes cegos e chaves |
+
+```bash
+python3 ep002/verificar_ep002.py
+```
+
+Para rodar o teste de novo, aumente antes o `max_tokens` da Anthropic em `run_ep002_frontier_stress.py`. Com 1.024, as respostas voltam a ser cortadas.
+
+---
+
 ## Licença
 
 MIT — use, audite, conteste e reproduza à vontade (só cite a fonte e mantenha o rigor estatístico!).
